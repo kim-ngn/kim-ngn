@@ -36,7 +36,7 @@ Numbers are puzzles waiting to be solved, and if you need someone to find a need
 
 ### 🥊 Boxe Reventin: an app for my boxing club
 I'm co-president and treasurer of the **Club de Boxe Reventin**, and I built the tools we use every day:
-- A **class booking app** (Streamlit + Supabase/PostgreSQL) with weekly planning, membership plans, cancellations and separate views for members, coaches and admins. Code: [boxe-reventin-planning](https://github.com/KimNgn38/boxe-reventin-planning).
+- A **class booking app** (Streamlit + Supabase/PostgreSQL) with weekly planning, membership plans, cancellations and separate views for members, coaches and admins. Code: [boxe-reventin-planning](https://github.com/kim-ngn/boxe-reventin-planning).
 - A **v2 with an analytics layer built with dbt**: season stats, attendance, a streak system, ranks and badges to keep members motivated. A nightly dbt build refreshes the models, and a snapshot keeps the history of each membership plan.
 - The club's [Instagram](https://www.instagram.com/boxereventin/) and [website](https://boxereventin.wordpress.com/).
 
@@ -44,7 +44,7 @@ I'm co-president and treasurer of the **Club de Boxe Reventin**, and I built the
 I'm preparing the **dbt Analytics Engineering Certification** (dbt Core 1.11) with a hands-on study path I'm building myself: modules graded by `pytest`, running locally on DuckDB, plus a Socratic tutor agent so I learn by doing rather than copying solutions.
 
 ### 💻 Les Rendez-vous du numérique
-A volunteer project: free talks to help people of all ages understand data and artificial intelligence (general public, seniors, schools). I built the website: [kimngn38.github.io/rendez-vous-numerique](https://kimngn38.github.io/rendez-vous-numerique/) · [code](https://github.com/KimNgn38/rendez-vous-numerique).
+A volunteer project: free talks to help people of all ages understand data and artificial intelligence (general public, seniors, schools). I built the website: [kim-ngn.github.io/rendez-vous-numerique](https://kim-ngn.github.io/rendez-vous-numerique/) · [code](https://github.com/kim-ngn/rendez-vous-numerique).
 
 ## 🌱 About me
 - 🥊 Boxing enthusiast, and proud to help the club grow: operations, treasury, communication and community.
@@ -53,6 +53,6 @@ A volunteer project: free talks to help people of all ages understand data and a
 - 🧑‍🍳 Cooking is one of my passions: I often make enough for ten people, even though there are only four of us! I like mixing sweet and savory and bringing cultural influences into the kitchen.
 
 ## 📊 My GitHub stats
-<a href="https://github.com/KimNgn38">
-  <img align="left" alt="KimNgn38's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=KimNgn38&count_private=true&show_icons=true&theme=radical" />
+<a href="https://github.com/kim-ngn">
+  <img align="left" alt="kim-ngn's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=kim-ngn&count_private=true&show_icons=true&theme=radical" />
 </a>
